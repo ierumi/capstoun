@@ -1,6 +1,6 @@
 # 📒 guestbook
 
-[![CI/CD](https://github.com/ReeneQo/capstoun/actions/workflows/ci.yml/badge.svg)](https://github.com/ReeneQo/capstoun/actions/workflows/ci.yml)
+[![CI/CD](https://github.com/ierumi/capstoun/actions/workflows/ci.yml/badge.svg)](https://github.com/ierumi/capstoun/actions/workflows/ci.yml)
 
 Гостевая книга на **FastAPI + PostgreSQL**, доведённая до прода: CI на каждый push,
 образы в GitHub Container Registry, версионированные релизы по git-тегам и
